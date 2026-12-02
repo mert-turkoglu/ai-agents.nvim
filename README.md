@@ -51,7 +51,7 @@ API key of your own, obviously.
 With [lazy.nvim](https://github.com/folke/lazy.nvim):
 
 ```lua
-{ "tw4/ai-agents.nvim" }
+{ "mert-turkoglu/ai-agents.nvim" }
 ```
 
 That is the whole install. Dependencies are pulled in and configured, the
@@ -60,14 +60,14 @@ mappings below work, and nothing loads until you first use it.
 To pin a release:
 
 ```lua
-{ "tw4/ai-agents.nvim", version = "*" }
+{ "mert-turkoglu/ai-agents.nvim", version = "*" }
 ```
 
 To change the mappings, override `keys` as you would for any lazy.nvim plugin:
 
 ```lua
 {
-  "tw4/ai-agents.nvim",
+  "mert-turkoglu/ai-agents.nvim",
   keys = {
     { "<leader>ap", "<cmd>AiAgents<cr>", desc = "Pick AI provider" },
     { "<leader>at", "<cmd>AiAgentsToggle<cr>", desc = "Show or hide the session" },
