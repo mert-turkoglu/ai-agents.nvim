@@ -1,4 +1,4 @@
--- Read by lazy.nvim, so `{ "tw4/ai-agents.nvim" }` on its own is a complete
+-- Read by lazy.nvim, so `{ "mert-turkoglu/ai-agents.nvim" }` on its own is a complete
 -- install: dependencies are pulled in and configured, the commands and the
 -- default mappings work, and nothing loads until you first reach for it.
 --
@@ -12,7 +12,7 @@
 -- loading until one is pressed. To change them, override `keys` in your own
 -- spec the way you would for any lazy.nvim plugin.
 return {
-  "tw4/ai-agents.nvim",
+  "mert-turkoglu/ai-agents.nvim",
   opts = { keymaps = false },
   cmd = { "AiAgents", "AiAgentsToggle", "AiAgentsAccept", "AiAgentsDeny" },
   keys = {
