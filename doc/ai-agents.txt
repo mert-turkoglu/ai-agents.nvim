@@ -39,7 +39,7 @@ Agents whose CLI is missing are listed last and name the binary they need.
 Both are declared as dependencies and configured for you, so with lazy.nvim
 the whole install is:
 >lua
-    { "tw4/ai-agents.nvim" }
+    { "mert-turkoglu/ai-agents.nvim" }
 <
 Nothing loads until you first use a command or mapping. To change the mappings,
 override `keys` in your own spec.
